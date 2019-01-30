@@ -29,7 +29,7 @@ The brain is a wet, biological system. The current activation level of a chunk i
 
 ## Decay
 
-Activation goes down over time. This is known as decay.
+Activation goes down over time. This is known as decay. It follows a classic "forgetting curve."
 
 ## Increasing Activation
 
