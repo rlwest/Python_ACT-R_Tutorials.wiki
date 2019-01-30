@@ -1,4 +1,6 @@
-There are many memory types. Some memories are of fact-like beliefs, such as that whales are mammals, or that Moskow is the Capital of Russia. These kinds of memories are fact-like (propositional), and we can often retrieve them and be consciously aware of them. Other kinds of memory might be associations between concepts (associative memories), or memories of how to do things (procedural memory).
+In the psychological theory that ACT-R uses, humans have many memory types. 
+
+Some memories are of fact-like beliefs, such as that whales are mammals, or that Moskow is the capital of Russia. These kinds of memories are fact-like (propositional), and we can often retrieve them and be consciously aware of them. Other kinds of memory might be associations between concepts (associative memories), or memories of how to do things (procedural memory).
 
 In ACT-R, the declarative memory is distinct from the procedural memory (which is the set of productions.)
 
