@@ -6,7 +6,7 @@ In ACT-R, the declarative memory is distinct from the procedural memory (which i
 
 Each declarative memory is called a "chunk."
 
-The ACT-R agent requests a memory from the declarative memory store, and retrieved memories go into the declarative memory buffer. 
+The ACT-R agent requests a memory from the declarative memory store, and retrieved memories go into the declarative memory buffer. We can think of this buffer's size as being able to hold about 2 to 6 chunks (often referred to as "four plus or minus two.")
 
 For example, an agent might want to recall the capital of Russia. They might submit a request to declarative memory that looks like this:
 
