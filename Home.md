@@ -8,5 +8,5 @@ The purpose of this wiki is to gently guide you through how to use Python ACT-R.
 3. [[Understanding the first example model| Understanding simple_production_v3.py]] simple_production_v3.py
 
 # Reference
-[[How to Run a Python ACT-R model|How to Run a Python ACT-R model]] that is already written
+[[How to Run a Python ACT-R model|How to Run a Python ACT-R model]] that is already written  
 Python ACT-R's theory of [[Declarative Memory|Declarative Memory]]
