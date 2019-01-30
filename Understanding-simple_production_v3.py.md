@@ -11,6 +11,10 @@ You can read over the comments in the file. This page has more detailed descript
 
 `from ccm.lib.actr import *  `
 
+
+<pre><code>This is a code block.
+</code></pre>
+
 For now, these commands should be in every Python ACT-R model you make.   
 They import the necessary functions for everything to run, and saves a record of what happened into a variable called "log."
 
