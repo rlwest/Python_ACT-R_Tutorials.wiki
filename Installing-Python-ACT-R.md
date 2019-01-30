@@ -1,5 +1,5 @@
 # Install Python ACT-R
-Install Python 2 point something. It doesn't matter which version of Python you install, as long as it's two point something. Make sure you have Idle (for purposes of this tutorial). 
+Install Python 2 point something. It doesn't matter which version of Python you install, as long as it's two point something. When this page was written, we were using 2.7.5. Make sure you have Idle, which is a programming environment (for purposes of this tutorial). 
 
 If you have trouble installing Python, follow this link: https://docs.python-guide.org/starting/installation/
 
