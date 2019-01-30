@@ -1,0 +1,1 @@
+Assuming you are using Idle (a Python programming environment), click on the window that has the model's code. Make sure it's saved, then hit f5, or go to the Run menu item and select "Run Module."
