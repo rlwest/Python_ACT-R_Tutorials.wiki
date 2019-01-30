@@ -21,7 +21,7 @@ A request production puts a copy of the chunk in the declarative memory buffer, 
 
 # Activation
 
-Your ability to retrieve a declarative memory is determined by its activation level. If the activation of a particular chunk is below the threshold, it cannot be retrieved. Higher activations are more quickly retrieved.
+Your ability to retrieve a declarative memory is determined by its current activation level ("activation.") If the activation of a particular chunk is below the threshold, it cannot be retrieved. Higher activations are more quickly retrieved.
 
 ## Noise
 
