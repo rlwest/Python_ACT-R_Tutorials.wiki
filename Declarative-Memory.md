@@ -33,6 +33,9 @@ The brain is a wet, biological system. The current activation level of a chunk i
 
 Activation goes down over time. This is known as decay. It follows a classic "forgetting curve;" a negative exponential. It will continue to do this until it asymptotes to the base level activation (see below). 
 
+![](https://cdn2.hubspot.net/hubfs/3314994/Imported_Blog_Media/ebbinghaus-diagram.png)
+
+
 ## Increasing Activation
 
 When you use a chunk, its activation level goes up. 
