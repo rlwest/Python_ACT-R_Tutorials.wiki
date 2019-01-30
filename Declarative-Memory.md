@@ -31,6 +31,12 @@ The brain is a wet, biological system. The current activation level of a chunk i
 
 Activation goes down over time. This is known as decay.
 
+## Increasing Activation
+
+When you use a chunk, its activation level goes up. 
+
 ## Base Activation
 
-No matter what you happen to be thinking about today, certain memories are more easily retrieved than others in general. A chunk's activation can decay until it reaches its base level. 
+No matter what you happen to be thinking about today, certain memories are more easily retrieved than others in general. A chunk's activation can decay until it reaches its base level. When we refer to "activation," we mean the current activation, and if we mean the base activation, we will call it as such.
+
+To raise the base level activation, the agent tries to add a new chunk to declarative memory, but that chunk already exists. So the agent either adds a new chunk to the declarative memory, or increases the base activation of the same chunk that already exists there. 
