@@ -3,6 +3,7 @@ Welcome to the Python ACT-R tutorials wiki.
 [//]: # (This syntax works like a comment, and won't appear in any output.)
 [//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
 
+
 The purpose of this wiki is to gently guide you through how to use Python ACT-R. 
 
 # Lessons 
