@@ -5,14 +5,14 @@ You can read over the comments in the file. This page has more detailed descript
 
 # Importing Functions to Make it Work
 
-`import ccm  `
-
-`log=ccm.log()     `
-
-`from ccm.lib.actr import *  `
 
 
-<pre><code>This is a code block.
+
+<pre><code>
+import ccm 
+log=ccm.log()     
+
+from ccm.lib.actr import *  
 </code></pre>
 
 For now, these commands should be in every Python ACT-R model you make.   
