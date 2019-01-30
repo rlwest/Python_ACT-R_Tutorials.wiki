@@ -21,7 +21,7 @@ Now you're going to download the zip file for the CCM Suite. CCM Stands for the 
 Now Python ACT-R should be installed. Now we're going to make sure it works. 
 
 # Downloading A Test Model. 
-Then download a simple production system. (this tutorial uses version 2) 
+Then download a simple production system. (this tutorial uses version 2)  
 https://sites.google.com/site/pythonactr/tutorials/1---simple-production
 Save it to the ccmsuite-master folder.
 
