@@ -26,4 +26,9 @@ class MyEnvironment(ccm.Model):
     pass
 </code></pre>
 
+# Creating the Agent
 
+In the following code, we create an instance of the ACTR class, called MyAgent.
+<pre><code>
+class MyAgent(ACTR):
+</code></pre>
