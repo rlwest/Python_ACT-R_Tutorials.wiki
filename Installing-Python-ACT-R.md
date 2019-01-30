@@ -13,9 +13,9 @@ https://github.com/tcstewar/ccmsuite
 Now you're going to download the zip file for the CCM Suite. CCM Stands for the "Common Cognitive Model."
 
 1. To do this, click the green “clone or download” button
-1. Select “download zip”
-1. Save it in the Python ACT-R folder you created. 
-1. On Windows, right click this zip file and upzip it. A new folder will be created, Called ccmsuite-master.
+2. Select “download zip”
+3. Save it in the Python ACT-R folder you created. 
+4. On Windows, right click this zip file and upzip it. A new folder will be created, Called ccmsuite-master.
 
 Now Python ACT-R should be installed. Now we're going to make sure it works. 
 
@@ -29,17 +29,17 @@ Now you're going to open the simple production system in idle.
 ## On a Mac
 You can do this by either doing this:
 1. Navigating to the ccmsuite-master folder, then
-1. right-clicking (control click on mac) the file called Simple_production_v2.py, Or whatever the most recent version is.
+2. right-clicking (control click on mac) the file called Simple_production_v2.py, Or whatever the most recent version is.
 
 or 
 
 1. in idle, going to file/open and navigating to it.
  
 ## Windows
-	1. Open Idle
-1. 	file/open
-1. 	Navigate to Simple_production_v2.py
-1. 	And double-click
+1. Open Idle
+2. 	file/open
+3. 	Navigate to Simple_production_v2.py
+4. 	And double-click
 
 Hit f5 to run it. The result should look something like this:  
 `Python 2.7.11 (v2.7.11:6d1b6a68f775, Dec  5 2015, 12:54:16) `  
