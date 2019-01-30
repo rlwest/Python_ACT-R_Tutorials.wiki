@@ -11,13 +11,16 @@ Go to the github for Python ACT-R.
 
 https://github.com/tcstewar/ccmsuite
 
-download the zip file for ccm suite
-	To do this, click the green “clone or download” button
-	Select “download zip”
-Save it somewhere sensible on your hard drive, like in dropbox.
-On Windows, right click this zip file and upzip it. A new folder will be created, 
-	Called ccmsuite-master
+Now you're going to download the zip file for the CCM Suite. CCM Stands for the "Common Cognitive Model."
 
+1. To do this, click the green “clone or download” button
+1. Select “download zip”
+1. Save it in the Python ACT-R folder you created. 
+1. On Windows, right click this zip file and upzip it. A new folder will be created, Called ccmsuite-master.
+
+Now Python ACT-R should be installed. Now we're going to make sure it works. 
+
+# Downloading A Test Model. 
 Then download a simple production system. (this tutorial uses version 2) 
 https://sites.google.com/site/pythonactr/tutorials/1---simple-production
 Save it to the ccmsuite-master folder.
