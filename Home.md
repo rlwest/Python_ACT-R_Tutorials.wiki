@@ -9,3 +9,4 @@ The purpose of this wiki is to gently guide you through how to use Python ACT-R.
 
 # Reference
 [[How to Run a Python ACT-R model|How to Run a Python ACT-R model]] that is already written
+Python ACT-R's theory of [[Declarative Memory|Declarative Memory]]
