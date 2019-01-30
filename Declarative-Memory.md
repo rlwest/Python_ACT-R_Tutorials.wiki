@@ -2,6 +2,8 @@ There are many memory types. Some memories are of fact-like beliefs, such as tha
 
 In ACT-R, the declarative memory is distinct from the procedural memory (which is the set of productions.)
 
+Each declarative memory is called a "chunk."
+
 The ACT-R agent requests a memory from the declarative memory store, and retrieved memories go into the declarative memory buffer. 
 
 For example, an agent might want to recall the capital of Russia. They might submit a request to declarative memory that looks like this:
@@ -16,3 +18,19 @@ If the agent knows that Moskow is the capital of Russia, then the full "chunk" w
 `Capital: Moskow`
 
 A request production puts a copy of the chunk in the declarative memory buffer, and another production will be activated in order to use it for anything.
+
+# Activation
+
+Your ability to retrieve a declarative memory is determined by its activation level. If the activation of a particular chunk is below the threshold, it cannot be retrieved. Higher activations are more quickly retrieved.
+
+## Noise
+
+The brain is a wet, biological system. The current activation level of a chunk is subject to some noise. 
+
+## Decay
+
+Activation goes down over time. This is known as decay.
+
+## Base Activation
+
+No matter what you happen to be thinking about today, certain memories are more easily retrieved than others in general. A chunk's activation can decay until it reaches its base level. 
