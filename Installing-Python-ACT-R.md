@@ -1,5 +1,6 @@
-Install Python 2 point something. 
-	Make sure you have Idle (for purposes of this tutorial)
+Install Python 2 point something. It doesn't matter which version of Python you install, as long as it's two point something. Make sure you have Idle (for purposes of this tutorial). 
+
+If you have trouble installing Python, follow this link: https://docs.python-guide.org/starting/installation/
 
 Make a folder on your hard drive for python act-r
 Go to the github for Python ACT-R.
