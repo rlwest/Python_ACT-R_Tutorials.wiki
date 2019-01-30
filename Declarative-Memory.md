@@ -27,7 +27,7 @@ Your ability to retrieve a declarative memory is determined by its current activ
 
 ## Noise
 
-The brain is a wet, biological system. The current activation level of a chunk is subject to some noise. 
+The brain is a wet, biological system. The current activation level of a chunk is subject to some noise. In Python ACT-R, noise is just about always set to 0.3.
 
 ## Decay
 
