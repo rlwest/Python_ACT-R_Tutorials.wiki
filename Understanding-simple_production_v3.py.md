@@ -21,7 +21,9 @@ They import the necessary functions for everything to run, and saves a record of
 # The Environment
 This is where we will eventually put things that are in the agent's environment--that is, not concepts in the head, but in the (simulated) world. But we're trying to keep things simple, so, for now, we will have nothing in the environment. To do this, we just put in 'pass.'
 
-`class MyEnvironment(ccm.Model):`
+<pre><code>
+class MyEnvironment(ccm.Model):
+    pass
+</code></pre>
 
-    `pass`
 
