@@ -35,6 +35,7 @@ Activation goes down over time. This is known as decay. It follows a classic "fo
 
 ![](https://cdn2.hubspot.net/hubfs/3314994/Imported_Blog_Media/ebbinghaus-diagram.png)
 
+In the real world, decay happens, but often declarative memories in the declarative memory buffer are pushed out by other retrieved memories. 
 
 ## Increasing Activation
 
