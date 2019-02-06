@@ -43,8 +43,6 @@ _Image from https://blog.wranx.com/ebbinghaus-forgetting-curve_
 
 In the real world, decay happens, but often declarative memories in the declarative memory buffer are pushed out by other retrieved memories. 
 
-In this image, the curves stay the same after every time the memory is used. Other graphs show the curve getting more shallow over time. In reality, the data is kind of messy.
-
 ## Increasing Activation
 
 When you use a chunk, its activation level goes up. 
