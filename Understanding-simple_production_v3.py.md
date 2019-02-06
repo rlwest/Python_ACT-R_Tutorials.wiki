@@ -50,6 +50,10 @@ def init():
 # Writing Productions
 Productions are created using the <pre>def</pre> command. If you already know how to program in Python, don't get confused by this! It works differently, because Python ACT-R rewrites some of how Python works at all. 
 
+The arguments of the <pre>def</pre>, the stuff that goes in the parentheses after the production name, is the list of preconditions. That is, the left-hand side (LHS) of the production. For the production to "match," these preconditions need to be satisfied. In this case, the focus needs to be <pre>goal:sandwich</pre> and <pre>object:bread</pre>.
+
+The body of the <pre>def</pre> function describes the right-hand side (RHS) of the production. In this case, we're just printing out "I have a piece of bread," then setting the goal to the next step in making a sandwich, which is to get the cheese.
+
 
 <pre><code>
 def bread_bottom(focus='goal:sandwich object:bread'):
