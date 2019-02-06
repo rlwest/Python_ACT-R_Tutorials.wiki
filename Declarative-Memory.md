@@ -23,7 +23,11 @@ A request production puts a copy of the chunk in the declarative memory buffer, 
 
 # Activation
 
-Your ability to retrieve a declarative memory is determined by its current activation level ("activation.") If the activation of a particular chunk is below the threshold, it cannot be retrieved. Higher activations are more quickly retrieved. The threshold can move up and down, depending on the agent's focus.
+Your ability to retrieve a declarative memory is determined by its current activation level ("activation.") If the activation of a particular chunk is below the threshold, it cannot be retrieved. Higher activations are more quickly retrieved. The threshold can move up and down, depending on the agent's focus. 
+
+According to ACT-R theory, the brain updates the activation of all memories all the time. But this is computationally expensive, so the implemented versions of ACT-R simplify this so computers can actually run it. 
+
+Activation can be turned on or off.
 
 ## Noise
 
@@ -38,6 +42,8 @@ Activation goes down over time. This is known as decay. It follows a classic "fo
 _Image from https://blog.wranx.com/ebbinghaus-forgetting-curve_
 
 In the real world, decay happens, but often declarative memories in the declarative memory buffer are pushed out by other retrieved memories. 
+
+In this image, the curves stay the same after every time the memory is used. Other graphs show the curve getting more shallow over time. In reality, the data is kind of messy.
 
 ## Increasing Activation
 
