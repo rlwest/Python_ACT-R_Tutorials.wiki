@@ -32,3 +32,32 @@ In the following code, we create an instance of the ACTR class, called MyAgent.
 <pre><code>
 class MyAgent(ACTR):
 </code></pre>
+
+# Creating the focus buffer
+The focus buffer is where we put goals. But we need to create the buffer, empty, first. 
+
+<pre><code>
+focus=Buffer()
+</code></pre>
+
+The init() function gets run automatically. We want the agent to start with a goal, a focus on something. Here we set the focus of the agent to the goal of making a sandwich, and, specifically, the bread, because getting the first piece of bread is the first step. 
+
+<pre><code>
+def init():
+        focus.set('goal:sandwich object:bread')
+</code></pre>
+
+# Writing Productions
+Productions are created using the <pre>def</pre> command. If you already know how to program in Python, don't get confused by this! It works differently, because Python ACT-R rewrites some of how Python works at all. 
+
+
+<pre><code>
+def bread_bottom(focus='goal:sandwich object:bread'):
+        ## In future models, it will actually do something.
+        ## For now it just prints something out for us to see.
+        print "I have a piece of bread"
+        ## To move on to the next step, we change the chunk that
+        ##    is in focus buffer by setting it to something new.
+        focus.set('goal:sandwich object:cheese')            
+</code></pre>
+
