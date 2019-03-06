@@ -55,5 +55,12 @@ To raise the base level activation, the agent tries to add a new chunk to declar
 
 ## Spreading Activation
 
-Memories activate other memories they are related to. This is called "spreading activation." 
+Memories activate other memories they are related to (the "targets.") This is called "spreading activation." We'll talk about it happening from a source memory to target memories. When a source activates a target, the source does not lose activation.
 
+How does Python ACT-R determine targets? It ignores slot names, and uses values. If a chunk contains the same symbol that is in the source, then that chunk is a target. This is Python ACT-R's implementation of semantic priming. 
+
+Only retrieved chunks are sources. Targets do not become sources unless they are retrieved. 
+
+There are also associative targets in Python ACT-R. That is, two things experienced simultaneously are connected by association, even if there's no relation between them (like has-a, or isa-a). 
+
+How much is spread? It's a function of a few things, including the strength of association between the two chunks. 
