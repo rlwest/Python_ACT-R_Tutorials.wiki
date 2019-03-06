@@ -41,7 +41,7 @@ Activation goes down over time. This is known as decay. It follows a classic "fo
 
 _Image from https://blog.wranx.com/ebbinghaus-forgetting-curve_
 
-In the real world, decay happens, but often declarative memories in the declarative memory buffer are pushed out by other retrieved memories. 
+In the real world, decay happens, but often declarative memories in the declarative memory buffer are pushed out by other retrieved memories. Some think of this decay as a stand-in for interference from other memories, but rather than modelling these distractions, we just approximate it with decay. 
 
 ## Increasing Activation
 
@@ -52,3 +52,8 @@ When you use a chunk, its activation level goes up.
 No matter what you happen to be thinking about today, certain memories are more easily retrieved than others in general. A chunk's activation can decay until it reaches its base level. When we refer to "activation," we mean the current activation, and if we mean the base activation, we will call it as such.
 
 To raise the base level activation, the agent tries to add a new chunk to declarative memory, but that chunk already exists. So the agent either adds a new chunk to the declarative memory, or increases the base activation of the same chunk that already exists there. 
+
+## Spreading Activation
+
+Memories activate other memories they are related to. This is called "spreading activation." 
+
