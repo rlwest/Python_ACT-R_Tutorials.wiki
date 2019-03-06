@@ -15,4 +15,4 @@ The purpose of this wiki is to gently guide you through how to use Python ACT-R.
 [//]: # (To input a newline, add two spaces at the end of a line of text. Does not work with code.)
 [[How to Run a Python ACT-R model|How to Run a Python ACT-R model]] that is already written  
 Python ACT-R's theory of [[Declarative Memory|Declarative Memory]]
-[Spreading Activation|Spreading Activation]
+Python ACT-R's theory of [[Spreading Activation|Spreading Activation]]
