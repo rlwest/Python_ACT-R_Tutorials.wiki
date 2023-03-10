@@ -17,9 +17,8 @@ Type into the command line
     python --version
 If the result is python 3 (3.1, 3.2., etc.) then you have it installed successfully already and you are ready to install Python ACT-R.
 
- 
-
-If you have trouble installing Python, follow this link: https://docs.python-guide.org/starting/installation/
+If Python is not on your machine, or you have some version of version 2, you need to install Python 3. Use the instructions at
+https://docs.python-guide.org/starting/installation/
 
 # Downloading Python ACT-R
 
