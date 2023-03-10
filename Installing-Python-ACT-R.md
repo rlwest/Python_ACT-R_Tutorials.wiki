@@ -1,16 +1,19 @@
 # Install Python
 To run Python ACT-R, you need to have Python 3 installed on your machine. 
+
 <details>
 <summary>Open a command Prompt on Windows</summary>
 <br>
 Hit the Windows key, then type cmd and hit Enter. This will bring up a command line interface.
 </details>
 
-<openCommandPromptWindows>
-<summary>Open a command Prompt on Windows</summary>
+<details>
+<summary>Open a command Prompt on Mac</summary>
 <br>
-Hit the Windows key, then type cmd and hit Enter. This will bring up a command line interface. 
-</openCommandPromptWindows>
+Hold down the Command key and hit the space bar. Then type terminal and hit Enter. This will bring up a command line interface.
+</details>
+
+
 
 Install Python 2 point something. It doesn't matter which version of Python you install, as long as it's two point something. When this page was written, we were using 2.7.5. Make sure you have Idle, which is a programming environment (for purposes of this tutorial). 
 
