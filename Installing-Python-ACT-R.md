@@ -1,6 +1,6 @@
 # This page is Obsolete
 
-Instead see github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACRRTutorials
+Instead see github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials
 
 # Install Python
 To run Python ACT-R, you need to have Python 3 installed on your machine. 
