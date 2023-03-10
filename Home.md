@@ -10,7 +10,7 @@ The purpose of this wiki is to gently guide you through how to use Python ACT-R.
 # Lessons 
 1. [[What is Python ACT-R?|What is Python ACT-R?]]
 2. obsolete? [[Installing Python ACT-R on your machine|Installing Python ACT-R]]
-2. [[Installing Python ACT-R on your machine|Installing Python ACT-R]]
+2. [[Installing Python ACT-R on your machine|Install Python ACT-R]]
 3. [[Understanding the first example model| Understanding simple_production_v3.py]] simple_production_v3.py
 
 # Reference
