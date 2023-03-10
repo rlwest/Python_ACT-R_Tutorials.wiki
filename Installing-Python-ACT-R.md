@@ -1,9 +1,9 @@
 # Install Python
 To run Python ACT-R, you need to have Python 3 installed on your machine. 
 <details>
-<summary>How do I dropdown?</summary>
+<summary>Open a command Prompt on Windows</summary>
 <br>
-This is how you dropdown.
+Hit the Windows key, then type cmd and hit Enter. This will bring up a command line interface.
 </details>
 
 <openCommandPromptWindows>
