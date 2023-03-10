@@ -13,7 +13,8 @@ Hit the Windows key, then type cmd and hit Enter. This will bring up a command l
 Hold down the Command key and hit the space bar. Then type terminal and hit Enter. This will bring up a command line interface.
 </details>
 
-Type into the command line "python --version"
+Type into the command line 
+    python --version
 If the result is python 3 (3.1, 3.2., etc.) then you have it installed successfully already and you are ready to install Python ACT-R.
 
  
